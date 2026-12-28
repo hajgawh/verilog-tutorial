@@ -1,0 +1,14 @@
+{
+  "name": "verilog-tutorial-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Verilog 入门课交互式学习网页（本地 iverilog 仿真后端）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:open": "node server.js --open"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
